@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"/><meta name="viewport"content="width=device-width,initial-scale=1"/><title>Formulario Multistep</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <div class="multi">
+    <h1>Registro</h1>
+    <form id="form">
+      <div class="step" data-step="1">
+        <input id="nombre" placeholder="Nombre" required>
+      </div>
+      <div class="step hidden" data-step="2">
+        <input id="email" placeholder="Email" type="email" required>
+      </div>
+      <div class="step hidden" data-step="3">
+        <input id="pass" placeholder="Contraseña" type="password" required>
+      </div>
+      <div class="actions">
+        <button type="button" id="prev">Anterior</button>
+        <button type="button" id="next">Siguiente</button>
+        <button type="submit" id="submit" class="hidden">Enviar</button>
+      </div>
+    </form>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
